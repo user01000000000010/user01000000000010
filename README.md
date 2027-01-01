@@ -1,5 +1,5 @@
 sthlm born and raised. kurdish background. incoming mscs student @ kth.
-self-taught systems engineer focusing on low-level gpu acceleration and custom cuda kernels (sm_90 / hopper). exploring asynchronous data movement—tile ir (cuda 13.3+), tma bulk transfers, and hardware barriers—to hide memory latency during attention and decode phases.
+self-taught and focusing on low-level gpu acceleration and custom cuda kernels (sm_90 / hopper). exploring asynchronous data movement—tile ir (cuda 13.3+), tma bulk transfers, and hardware barriers—to hide memory latency during attention and decode phases.
 tooling: google antigravity for code development but rather as a complementor, and google colab as the notebook handling the interactive documents.
 
 unaffiliated with any center, open to async/project-based remote collaboration and networking across fields.
